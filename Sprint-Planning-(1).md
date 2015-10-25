@@ -50,7 +50,7 @@ Sprint 1 backlog
 
 * T4
     * Developer: 李晓凯
-    * Time: 1 week
+    * Time: 3 days
 
 * T5
     * Developer: 刘锦信
@@ -58,7 +58,7 @@ Sprint 1 backlog
 
 * T6
     * Developer: 李晓凯
-    * Time: 1 week
+    * Time: 3 days
 
 * T7
     * Developer: 刘锦信
