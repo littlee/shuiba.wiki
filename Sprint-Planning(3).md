@@ -99,3 +99,11 @@
 * T14
     * Developer: 刘锦信
     * Time: 1 hour
+
+* 美工
+    * Developer: 谭祖欣
+    * Time: 1 day
+
+* APP logo
+    * Developer: 李晓凯
+    * Time: 3 hours
