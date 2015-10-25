@@ -28,7 +28,7 @@
 ##Assign the tasks to dev
 * T1
     * Developer: 李晓凯
-    * Time: 5 days
+    * Time: 2 days
 
 * T2
     * Developer: 谭祖欣
@@ -36,7 +36,7 @@
 
 * T3
     * Developer: 李晓凯
-    * Time: 4 days
+    * Time: 2 days
 
 * T4
     * Developer: 刘锦信
