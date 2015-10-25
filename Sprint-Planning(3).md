@@ -10,38 +10,92 @@
 * 美工
 * APP logo
 
-***
 ##Label
 * Sprint 3 backlog
 
-***
 ##Decompose each story into tasks
 * US7
-    * T1 做故事图文（李晓凯）
-    * T2 读取文件，接入故事图文（刘锦信）
+    * T1 做故事图文
+    * T2 读取文件，接入故事图文
 
 * US8
-    * T3 制作录制界面（谭祖欣）
-    * T4 录制按钮反应（刘锦信）
+    * T3 制作录制界面
+    * T4 录制按钮反应
 * US9
-    * T5 结束录制，存入文件（刘锦信）
+    * T5 结束录制，存入文件
 
 * US10
-    * T6 读取录音文件，播放（李晓凯）
+    * T6 读取录音文件，播放
 
 * US11
-    * T7 覆盖原录音，重新录入（刘锦信）
+    * T7 覆盖原录音，重新录入
 
 * US12
-    * T8 制作孩子故事选择列表界面（谭祖欣）
-    * T9 读取文件形成列表（李晓凯）
+    * T8 制作孩子故事选择列表界面
+    * T9 读取文件形成列表
 
 * US13
-    * T10 制作跳转到播放界面（谭祖欣）
-    * T11 读取本故事首个录音文件和图文（陈禹弟）
-    * T12 自动连续读取后续录音文件和图文（陈禹弟）
+    * T10 制作跳转到播放界面
+    * T11 读取本故事首个录音文件和图文
+    * T12 自动连续读取后续录音文件和图文
 
 * US14
-    * T13 返回键反应，停止读取（刘锦信）
-    * T14 返回故事选择界面（刘锦信）
+    * T13 返回键反应，停止读取
+    * T14 返回故事选择界面
 
+##Assign the tasks to dev
+* T1
+    * Developer: 李晓凯
+    * Time: 3 days
+
+* T2
+    * Developer: 刘锦信
+    * Time: 2 Hours
+
+* T3
+    * Developer: 谭祖欣
+    * Time: 1 hour
+
+* T4
+    * Developer: 刘锦信
+    * Time: 10 hours
+
+* T5
+    * Developer: 刘锦信
+    * Time: 8 hours
+
+* T6
+    * Developer: 李晓凯
+    * Time: 5 hours
+
+* T7
+    * Developer: 刘锦信
+    * Time: 5 hours
+
+* T8
+    * Developer: 谭祖欣
+    * Time: 1 hour
+
+* T9
+    * Developer: 李晓凯
+    * Time: 1 Hour
+
+* T10
+    * Developer: 谭祖欣
+    * Time: 1 Hour
+
+* T11
+    * Developer: 陈禹弟
+    * Time: 3 days
+
+* T12
+    * Developer: 陈禹弟
+    * Time: 3 days
+
+* T13
+    * Developer: 刘锦信
+    * Time: 1 hour
+
+* T14
+    * Developer: 刘锦信
+    * Time: 1 hour
