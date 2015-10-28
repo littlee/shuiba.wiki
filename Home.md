@@ -30,11 +30,8 @@
 * [sprint3](https://github.com/littlee/shuiba/wiki/Sprint-Planning(3))
 
 # Demo & Retrospectives
-•	Organized in inverse chronological order 
-•	Demo & Retrospectives 3
-•	Demo & Retrospectives 2
-•	Demo & Retrospectives 1
-•	…
+*	[Demo3](https://github.com/littlee/shuiba/blob/master/img/Demo3.jpg)
+
 # Testing
 * [Testing](https://github.com/littlee/shuiba/blob/master/文档/~%24测试文档.docx)
 
