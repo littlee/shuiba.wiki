@@ -49,5 +49,7 @@
 * wiki
 * Android studio
 * Microsoft Office
+* ps
+* eclipse
 
 
