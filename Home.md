@@ -36,29 +36,18 @@
 •	Demo & Retrospectives 1
 •	…
 # Testing
-•	Link to bug reports organized by sprint
-o	Sprint 1
-o	Sprint 2
-o	Sprint 2
-o	…
-•	Reports on testing
+* [Testing](https://github.com/littlee/shuiba/blob/master/文档/~%24测试文档.docx)
+
 # Process description
-•	Reflection on the process used during the project (to be done at the end of the semester)
+* [Process Reflection](https://github.com/littlee/shuiba/wiki/SoftwareProcessReflection)
+
 # Communications
-•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-# Calendar 
-•	Link
+* 交流主要是平时面对面的讨论，有时会使用微信或qq。 
+
 # Tools
 * github
 * wiki
 * Android studio
 * Microsoft Office
 
-NB: 
-•	The organization of the wiki is important
-•	The English is important
-•	The form is important. It must be easy for the reader to go through all the material
-•	Create pages if necessary to make the documentation easier to read
-•	Please do not use long urls. Use short urls
-•	The organization of the wiki can be changed but all the components must be available
-•	The size of the images on the wiki must be adapted
+
