@@ -25,9 +25,9 @@
 •	We need to have access to all the content in one click!
 
 # Scrums
-•[Sprint 1](https://github.com/littlee/shuiba/wiki/Sprint-Goal-(1))
-•
-•
+•[sprint1](https://github.com/littlee/shuiba/wiki/Sprint-Planning-(1))
+•[sprint2](https://github.com/littlee/shuiba/wiki/Sprint-Planning-(2))
+•[sprint3](https://github.com/littlee/shuiba/wiki/Sprint-Planning(3))
 •
 # Demo & Retrospectives
 •	Organized in inverse chronological order 
