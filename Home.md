@@ -30,7 +30,9 @@
 * [sprint3](https://github.com/littlee/shuiba/wiki/Sprint-Planning(3))
 
 # Demo & Retrospectives
-*	[Demo3](https://github.com/littlee/shuiba/blob/master/img/Demo3.jpg)
+* [Demo3](https://github.com/littlee/shuiba/blob/master/img/Demo3.jpg)
+* [Demo2](https://github.com/littlee/shuiba/blob/master/img/Demo2.jpg)
+* [Demo1](https://github.com/littlee/shuiba/blob/master/img/Demo1.jpg)
 
 # Testing
 * [Testing](https://github.com/littlee/shuiba/blob/master/文档/~%24测试文档.docx)
