@@ -14,7 +14,7 @@
 * [Idea Proposal](https://github.com/littlee/shuiba/wiki/Idea-Proposal)
 
 # Product Backlog
-* [Product Backlog](https://github.com/littlee/shuiba/blob/master/文档/Product%20Backlog.xlsx)
+* [Product Backlog](https://github.com/littlee/shuiba/wiki/Product-Backlog)
 
 # 需求验证
 * [需求验证](https://github.com/littlee/shuiba/wiki/%E9%9C%80%E6%B1%82%E9%AA%8C%E8%AF%81)
