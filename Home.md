@@ -33,7 +33,7 @@
 * [Demo1](https://github.com/littlee/shuiba/blob/master/img/Demo1.jpg)
 
 # Testing
-* [Testing](https://github.com/littlee/shuiba/blob/master/文档/~%24测试文档.docx)
+* [Testing](https://github.com/littlee/shuiba/wiki/%E6%B5%8B%E8%AF%95%E6%96%87%E6%A1%A3)
 
 # Process description
 * [Process Reflection](https://github.com/littlee/shuiba/wiki/SoftwareProcessReflection)
