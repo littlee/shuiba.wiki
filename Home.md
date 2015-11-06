@@ -16,6 +16,9 @@
 # Product Backlog
 * [Product Backlog](https://github.com/littlee/shuiba/blob/master/文档/Product%20Backlog.xlsx)
 
+# 需求验证
+* [需求验证](https://github.com/littlee/shuiba/wiki/%E9%9C%80%E6%B1%82%E9%AA%8C%E8%AF%81)
+
 # SoftProcessReflection
 * [SoftProcessReflection](https://github.com/littlee/shuiba/wiki/SoftwareProcessReflection)
 
