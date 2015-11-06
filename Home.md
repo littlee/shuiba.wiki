@@ -19,11 +19,6 @@
 # Architecture &Design
 * [Design](https://github.com/littlee/shuiba/wiki/产品原图)
 
-# Content
-•	Link to the content (questionnaire, pictures, links etc…)
-•	This may be in GitHub issues and labelled as Content
-•	We need to have access to all the content in one click!
-
 # Scrums
 * [sprint1](https://github.com/littlee/shuiba/wiki/Sprint-Planning-(1))
 * [sprint2](https://github.com/littlee/shuiba/wiki/Sprint-Planning-(2))
